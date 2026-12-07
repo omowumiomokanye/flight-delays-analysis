@@ -11,9 +11,9 @@ The project was a collaborative effort involving data analysis and visualisation
 
 ## Project Files
 
-- **Excel Workbook:** Contains the dataset and Excel analysis.
-- **Power BI Dashboard:** Interactive dashboard developed to visualise flight delays and on-time performance.
-- **Analytical Report:** Documents the group's analysis, findings and recommendations.
+- [Excel Workbook](Airline_Delay_Cause_CLEANED_final%20(1)%20(2)..3..xlsx) – Contains the dataset and Excel analysis.
+- [Power BI Dashboard](Group%2013%20Analysis%20of%20flight%20delays%20and%20on%20time%20performance%20of%20the%20aviation%20sector.pbix) – Dashboard developed to visualise flight delays and on-time performance.
+- [Analytical Report](Flight%20Delays%20-%20Analytical%20Report%20(Group%2013).docx) – Documents the group's analysis, findings and recommendations.
 
 ## My Contributions
 
