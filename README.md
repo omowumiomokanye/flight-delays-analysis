@@ -9,6 +9,12 @@ The project was a collaborative effort involving data analysis and visualisation
 - Microsoft Excel
 - Power BI
 
+## Project Files
+
+- **Excel Workbook:** Contains the dataset and Excel analysis.
+- **Power BI Dashboard:** Interactive dashboard developed to visualise flight delays and on-time performance.
+- **Analytical Report:** Documents the group's analysis, findings and recommendations.
+
 ## My Contributions
 
 **Microsoft Excel**
